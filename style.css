@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fb;
+    color: #333;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 25px 15px;
+    background: linear-gradient(135deg, #4a90e2, #6fc3ff);
+    color: white;
+}
+
+.header h1 {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.header p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* DASHBOARD */
+.dashboard {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* LEFT PANEL */
+.left-panel {
+    width: 30%;
+}
+
+.left-panel h2 {
+    margin-bottom: 15px;
+}
+
+.left-panel label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.left-panel input,
+.left-panel select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+    transition: 0.2s;
+}
+
+.left-panel input:focus,
+.left-panel select:focus {
+    border-color: #4a90e2;
+}
+
+/* MODULES */
+.modules {
+    margin-bottom: 15px;
+}
+
+.modules label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #4a90e2, #357bd8);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(74,144,226,0.3);
+}
+
+/* RIGHT PANEL */
+.right-panel {
+    width: 70%;
+}
+
+.output-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.status {
+    font-size: 14px;
+    color: green;
+}
+
+/* OUTPUT BOX */
+.output-box {
+    margin-top: 15px;
+    background: #0f172a;
+    color: #00ff9c;
+    padding: 15px;
+    border-radius: 12px;
+    height: 450px;
+    overflow-y: auto;
+    font-family: monospace;
+    font-size: 13px;
+}
+
+/* SCROLLBAR */
+.output-box::-webkit-scrollbar {
+    width: 6px;
+}
+.output-box::-webkit-scrollbar-thumb {
+    background: #4a90e2;
+    border-radius: 10px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 900px) {
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .left-panel,
+    .right-panel {
+        width: 100%;
+    }
+
+    .output-box {
+        height: 300px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+}

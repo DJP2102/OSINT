@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ultra OSINT System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <h1>Ultra OSINT System</h1>
+    <p>Open Source Intelligence Dashboard</p>
+</div>
+
+<div class="dashboard">
+
+    <!-- LEFT PANEL -->
+    <div class="card left-panel">
+        <h2>Control Panel</h2>
+
+        <label>Target</label>
+        <input id="target" placeholder="Enter domain / username / phone">
+
+        <label>Scan Depth</label>
+        <select>
+            <option>Basic</option>
+            <option>Medium</option>
+            <option>Deep</option>
+        </select>
+
+        <h3>Modules</h3>
+
+        <div class="modules">
+            <label><input type="checkbox" id="whois" checked> WHOIS</label>
+            <label><input type="checkbox" id="dns"> DNS</label>
+            <label><input type="checkbox" id="ip"> IP Address</label>
+            <label><input type="checkbox" id="dork"> Dorks</label>
+            <label><input type="checkbox" id="username"> Username</label>
+            <label><input type="checkbox" id="phone"> Phone</label>
+        </div>
+
+        <button onclick="startScan()">🚀 Start Scan</button>
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="card right-panel">
+        <div class="output-header">
+            <h2>Live Output</h2>
+            <span class="status">● Ready</span>
+        </div>
+
+        <div id="output" class="output-box">
+            <p>[INFO] System Ready...</p>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
